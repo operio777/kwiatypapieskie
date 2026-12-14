@@ -33,3 +33,8 @@
 .category-related{margin-top:28px}
 .category-related a{margin:0 20px 15px 0;gap:10px}
 @media(max-width:700px){.category-hero{padding:35px 0 42px}.category-hero-grid{grid-template-columns:1fr;gap:24px}.category-hero-grid>img{height:300px}.category-content,.category-guide{padding:50px 0}}
+
+/* SEO navigation: preserve all sections and collapse menu before it becomes crowded. */
+@media(min-width:901px) and (max-width:1150px){.navbar nav{gap:16px}.navbar .navcta{padding:10px 14px}}
+@media(min-width:701px) and (max-width:900px){.navbar{min-height:75px}.toggle{display:block;background:none;border:1px solid #b9c5b7;color:var(--ink);padding:8px 12px;cursor:pointer}.navbar nav{display:none;position:absolute;top:75px;left:0;right:0;background:var(--cream);flex-direction:column;align-items:stretch;gap:0;padding:15px 26px;box-shadow:0 10px 20px #0001}.navbar nav.open{display:flex}.navbar nav>a{padding:14px}}
+.navbar nav>a[aria-current="page"]{color:#957753;text-decoration:underline;text-underline-offset:4px}
